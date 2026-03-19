@@ -41,5 +41,5 @@ temperature-converter/
 
 ## 👨‍💻 Author
 
-Made by [Your Name]  
+Made by Rakibul Haque  
 Submitted for **Ramadan Comeback Challenge** — Programming Hero
